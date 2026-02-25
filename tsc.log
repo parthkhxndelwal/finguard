@@ -1,0 +1,16 @@
+﻿.next/dev/types/validator.ts(126,31): error TS2344: Type 'typeof import("D:/finguard/app/api/risk/[accountId]/route")' does not satisfy the constraint 'RouteHandlerConfig<"/api/risk/[accountId]">'.
+  Types of property 'GET' are incompatible.
+    Type '(request: Request, { params }: { params: { accountId: string; }; }) => Promise<NextResponse<{ accountId: string; liveStats: any; processedState: any; history: any[]; }> | NextResponse<{ error: any; }>>' is not assignable to type '(request: NextRequest, context: { params: Promise<{ accountId: string; }>; }) => void | Response | Promise<void | Response>'.
+      Types of parameters '__1' and 'context' are incompatible.
+        Type '{ params: Promise<{ accountId: string; }>; }' is not assignable to type '{ params: { accountId: string; }; }'.
+          Types of property 'params' are incompatible.
+            Property 'accountId' is missing in type 'Promise<{ accountId: string; }>' but required in type '{ accountId: string; }'.
+.next/types/validator.ts(126,31): error TS2344: Type 'typeof import("D:/finguard/app/api/risk/[accountId]/route")' does not satisfy the constraint 'RouteHandlerConfig<"/api/risk/[accountId]">'.
+  Types of property 'GET' are incompatible.
+    Type '(request: Request, { params }: { params: { accountId: string; }; }) => Promise<NextResponse<{ accountId: string; liveStats: any; processedState: any; history: any[]; }> | NextResponse<{ error: any; }>>' is not assignable to type '(request: NextRequest, context: { params: Promise<{ accountId: string; }>; }) => void | Response | Promise<void | Response>'.
+      Types of parameters '__1' and 'context' are incompatible.
+        Type '{ params: Promise<{ accountId: string; }>; }' is not assignable to type '{ params: { accountId: string; }; }'.
+          Types of property 'params' are incompatible.
+            Property 'accountId' is missing in type 'Promise<{ accountId: string; }>' but required in type '{ accountId: string; }'.
+app/dashboard/simulation/page.tsx(8,23): error TS2307: Cannot find module '@/components/ui/label' or its corresponding type declarations.
+lib/engine/WorkerPool.ts(76,63): error TS7006: Parameter 't' implicitly has an 'any' type.
